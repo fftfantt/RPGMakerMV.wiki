@@ -34,8 +34,8 @@
  * 引数5：フォントサイズ
  * 引数6：画面Ｘ
  * 引数7：画面Ｙ
- * 引数8：表示モード[表示 or 非表示 or DISPLAY or HIDE]
- * 引数9：表示形式[Dが日 Hが時間 Mが分 Sが秒 Xが1/10秒 Cが1/100秒]※MMで頭0表示
+ * 引数8：表示モード [表示 or 非表示 or DISPLAY or HIDE]
+ * 引数9：表示形式 [Dが日 Hが時間 Mが分 Sが秒 Xが1/10秒 Cが1/100秒]※MMで頭0表示
 ```
  記述例：
    オリジナルタイマー 設定 ダウン 2d1h30m 99 24 10 10 表示 D日 HH時MM分SS.XC秒
@@ -46,7 +46,7 @@
 
 > ### オリジナルタイマーの開始
 
- * 引数1： タイマーの開始[開始 or 再開 or START]
+ * 引数1： タイマーの開始 [開始 or 再開 or START]
 ```
  記述例：
    オリジナルタイマー 開始
@@ -55,7 +55,7 @@
 
 > ### オリジナルタイマーの停止
 
- * 引数1： タイマーの停止[停止 or STOP]
+ * 引数1： タイマーの停止 [停止 or STOP]
 ```
  記述例：
    オリジナルタイマー 停止
@@ -64,7 +64,7 @@
 
 > ### オリジナルタイマーの表示
 
- * 引数1： タイマーの表示[表示 or DISPLAY]
+ * 引数1： タイマーの表示 [表示 or DISPLAY]
 ```
  記述例：
    オリジナルタイマー 表示
@@ -73,7 +73,7 @@
 
 > ### オリジナルタイマーの非表示
 
- * 引数1： タイマーの非表示[非表示 or HIDE]
+ * 引数1： タイマーの非表示 [非表示 or HIDE]
 ```
  記述例：
    オリジナルタイマー 非表示
@@ -82,7 +82,7 @@
 
 > ### オリジナルタイマーの初期化
 
- * 引数1： タイマーの初期化[初期化 or INITIALIZE]
+ * 引数1： タイマーの初期化 [初期化 or INITIALIZE]
 ```
  記述例：
    オリジナルタイマー 初期化
@@ -91,11 +91,25 @@
 
 > ### オリジナルタイマーの値取得
 
- * 引数1： タイマーの値取得[取得 or GET]
- * 引数2： 取得する値の種類[状態 or STATE or 表示値 or DISPLAYVALUE or セット値 or VALUE]
+ * 引数1： タイマーの値取得 [取得 or GET]
+ * 引数2： 取得する値の種類 [状態 or STATE or 表示値 or DISPLAYVALUE or 値 etc.]
  * 引数3： 取得した値格納用の変数
 ```
  記述例：
-   オリジナルタイマー 初期化
-   ORIGINALTIMER INITIALIZE
+   オリジナルタイマー 取得 状態 1
+   ORIGINALTIMER GET STATE 1
+   オリジナルタイマー 取得 表示値 1
+   ORIGINALTIMER GET DISPLAYVALUE 1
+   オリジナルタイマー 取得 値 1
+   ORIGINALTIMER GET VALUE 1
+   オリジナルタイマー 取得 日 1
+   ORIGINALTIMER GET DAY 1
+   オリジナルタイマー 取得 時 1
+   ORIGINALTIMER GET HR 1
+   オリジナルタイマー 取得 分 1
+   ORIGINALTIMER GET MIN 1
+   オリジナルタイマー 取得 秒 1
+   ORIGINALTIMER GET SEC 1
+   オリジナルタイマー 取得 コンマ秒 1
+   ORIGINALTIMER GET HSEC 1
 ```
