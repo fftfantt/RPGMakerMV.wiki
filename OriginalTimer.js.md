@@ -88,3 +88,14 @@
    オリジナルタイマー 初期化
    ORIGINALTIMER INITIALIZE
 ```
+
+> ### オリジナルタイマーの値取得
+
+ * 引数1： タイマーの値取得[取得 or GET]
+ * 引数2： 取得する値の種類[状態 or STATE or 表示値 or DISPLAYVALUE or セット値 or SETVALUE]
+ * 引数3： 取得した値格納用の変数
+```
+ 記述例：
+   オリジナルタイマー 初期化
+   ORIGINALTIMER INITIALIZE
+```
