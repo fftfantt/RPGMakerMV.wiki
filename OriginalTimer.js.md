@@ -25,6 +25,7 @@
 |取得   |オリジナルタイマーの値取得
 
 ### オリジナルタイマーの設定
+
  * 引数1：タイマーの設定 [設定 or SET]
  * 引数2：タイマーの種類 [アップ or ダウン or UP or DOWN] 
  * 引数3：設定時間 [dが日 hが時間 mが分 sが秒 xが1/10秒 cが1/100秒]
@@ -38,5 +39,6 @@
 　■ 記述例
  　* オリジナルタイマー 設定 ダウン 2d1h30m 99 24 10 10 表示 D日 HH時MM分SS.XC秒
 　 * ORIGINALTIMER SET DOWN 1h30m 99 24 10 10 DISPLAY HH:MM:SS:XC
+
  　* オリジナルタイマー 設定 アップ 1h30m 10 24 630 10 非表示 HH:MM:SS.XC
 　 * ORIGINALTIMER SET UP 1h30m 10 24 630 10 HIDE HH:MM:SS.XC
