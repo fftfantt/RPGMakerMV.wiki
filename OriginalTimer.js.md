@@ -80,11 +80,11 @@
    ORIGINALTIMER HIDE
 ```
 
-> ### オリジナルタイマーの停止
+> ### オリジナルタイマーの初期化
 
- * 引数1： タイマーの停止[停止 or STOP]
+ * 引数1： タイマーの初期化[初期化 or INITIALIZE]
 ```
  記述例：
-   オリジナルタイマー 停止
-   ORIGINALTIMER STOP
+   オリジナルタイマー 初期化
+   ORIGINALTIMER INITIALIZE
 ```
