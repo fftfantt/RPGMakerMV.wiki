@@ -47,9 +47,9 @@
 
  * 引数1： タイマーの開始[開始 or 再開 or START]
 ```
-記述例：
- * 　　オリジナルタイマー 開始
- * 　　ORIGINALTIMER START
+ 記述例：
+  オリジナルタイマー 開始
+  ORIGINALTIMER START
 ```
 
 ```
