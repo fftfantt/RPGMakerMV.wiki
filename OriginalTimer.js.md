@@ -36,6 +36,7 @@
  * 引数7：画面Ｙ
  * 引数8：表示モード[表示 or 非表示 or DISPLAY or HIDE]
  * 引数9：表示形式[Dが日 Hが時間 Mが分 Sが秒 Xが1/10秒 Cが1/100秒]※MMで頭0表示
+
 記述例：
  * オリジナルタイマー 設定 ダウン 2d1h30m 99 24 10 10 表示 D日 HH時MM分SS.XC秒
  * ORIGINALTIMER SET DOWN 1h30m 99 24 10 10 DISPLAY HH:MM:SS:XC
@@ -47,5 +48,13 @@
  * 引数1： タイマーの開始[開始 or 再開 or START]
 
 記述例：
+ * 　　オリジナルタイマー 開始
+ * 　　ORIGINALTIMER START
 
 > ### オリジナルタイマーの停止
+
+ * 引数1： タイマーの停止[停止 or STOP]
+
+記述例：
+ * 　　オリジナルタイマー 停止
+ * 　　ORIGINALTIMER STOP
