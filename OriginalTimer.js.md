@@ -5,13 +5,17 @@
  * 初期パラメータにより、セーブデータに含めることも、含めずに使用することも可能です。
  * 設定値により、いろいろな表示形式に対応しており、表示・非表示の切り替えも自在です。
  * 一時停止、フォントサイズの変更、表示位置の変更等にも対応しています。
+
 ![](https://f4203963eb888c8f2e98ad9045f2b89e6c141ee1.googledrive.com/host/0BxiSZT-B8lvFOUFhVTF6VjNnUGc/GitHub_image/SnapCrab_NoName_2016-3-18_23-16-0_No-00.png)
+
 > ## 使用方法
 
  * プラグインをONにして初期パラメータTimerSaveの値を設定してください。
  * TimerSaveの初期値はNOなのでタイマーの値をセーブに含める場合はYESにしてください。
  * プラグインコマンドでオリジナルタイマーを設定後に開始して値の取得などを行います。
+
 ![](https://f4203963eb888c8f2e98ad9045f2b89e6c141ee1.googledrive.com/host/0BxiSZT-B8lvFOUFhVTF6VjNnUGc/GitHub_image/SnapCrab_NoName_2016-3-18_23-30-52_No-00.png)
+
 > ## プラグインコマンド
 
 |コマンドの種類       | コマンドの内容              |コマンドの説明|
