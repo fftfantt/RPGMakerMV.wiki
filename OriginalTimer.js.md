@@ -9,6 +9,7 @@
 
 ![](https://f4203963eb888c8f2e98ad9045f2b89e6c141ee1.googledrive.com/host/0BxiSZT-B8lvFOUFhVTF6VjNnUGc/GitHub_image/SnapCrab_NoName_2016-3-18_23-16-0_No-00.png)
 
+
 > ## 使用方法
 
  * プラグインをONにして初期パラメータTimerSaveの値を設定してください。
@@ -16,9 +17,11 @@
 
 ![](https://f4203963eb888c8f2e98ad9045f2b89e6c141ee1.googledrive.com/host/0BxiSZT-B8lvFOUFhVTF6VjNnUGc/GitHub_image/SnapCrab_NoName_2016-3-18_23-30-52_No-00.png)
 
+
  * プラグインコマンドでオリジナルタイマーを設定後に開始して値の取得などを行います。
 
 ![](https://f4203963eb888c8f2e98ad9045f2b89e6c141ee1.googledrive.com/host/0BxiSZT-B8lvFOUFhVTF6VjNnUGc/GitHub_image/SnapCrab_NoName_2016-3-18_23-39-13_No-00.png)
+
 
 > ## プラグインコマンド
 
