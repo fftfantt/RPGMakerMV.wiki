@@ -37,10 +37,10 @@
  * 引数9：表示形式 [Dが日 Hが時間 Mが分 Sが秒 Xが1/10秒 Cが1/100秒]※MMで頭0表示
 ```
  記述例：
-   オリジナルタイマー 設定 ダウン 2d1h30m 99 24 10 10 表示 D日 HH時MM分SS.XC秒
-   ORIGINALTIMER SET DOWN 1h30m 99 24 10 10 DISPLAY HH:MM:SS:XC
-   オリジナルタイマー 設定 アップ 1h30m 10 24 630 10 非表示 HH:MM:SS.XC
-   ORIGINALTIMER SET UP 1h30m 10 24 630 10 HIDE HH:MM:SS.XC
+   オリジナルタイマー 設定 ダウン 2d1h30m 99 24 10 12 表示 D日 HH時MM分SS.XC秒
+   ORIGINALTIMER SET DOWN 1h30m 99 24 10 12 DISPLAY HH:MM:SS:XC
+   オリジナルタイマー 設定 アップ 1h30m 10 24 630 12 非表示 HH:MM:SS.XC
+   ORIGINALTIMER SET UP 1h30m 10 24 63 12 HIDE HH:MM:SS.XC
 ```
 
 > ### オリジナルタイマーの開始
