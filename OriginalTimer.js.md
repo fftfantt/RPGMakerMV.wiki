@@ -137,12 +137,12 @@
 
 ```
  記述例：
- * 　　オリジナルタイマー スイッチ オン 1
- * 　　ORIGINALTIMER SWITCH ON 1
- * 　　オリジナルタイマー スイッチ オフ 2
- * 　　ORIGINALTIMER SWITCH OFF 2
- * 　　オリジナルタイマー スイッチ リバース 3
- * 　　ORIGINALTIMER SWITCH REVERSE 3
+   　　オリジナルタイマー スイッチ オン 1
+   　　ORIGINALTIMER SWITCH ON 1
+   　　オリジナルタイマー スイッチ オフ 2
+   　　ORIGINALTIMER SWITCH OFF 2
+   　　オリジナルタイマー スイッチ リバース 3
+   　　ORIGINALTIMER SWITCH REVERSE 3
 ```
 
 > ### オリジナルタイマーのカウントリセット
@@ -151,6 +151,6 @@
 
 ```
  記述例：
- * 　　オリジナルタイマー リセット
- * 　　ORIGINALTIMER RESET
+  　　 オリジナルタイマー リセット
+  　　 ORIGINALTIMER RESET
 ```
