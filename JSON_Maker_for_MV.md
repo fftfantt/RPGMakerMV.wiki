@@ -96,7 +96,7 @@ ZIPファイルから解凍するだけです。
 ### アンインストール
 
 「JSON Maker for MV.exe」と「README.txt」を破棄してください。
-レジストリーの書き出しなのは行ってません。
+レジストリーの書き出しなどは行ってません。
 
 <br>
 
@@ -116,4 +116,5 @@ https://osdn.jp/projects/opensource/wiki/licenses%2FMIT_license
 Copyright (c) 2016 fftfantt
 
 This software is released under the MIT License.
+
 http://opensource.org/licenses/mit-license.php
