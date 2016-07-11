@@ -2,6 +2,9 @@
 (function() {
 'use strict';
 
+(function() {
+'use strict';
+
 // プロジェクトディレクトリー
   DataManager.databaseDirectoryPath = function() {
     var path = window.location.pathname.replace(/(\/www|)\/[^\/]*$/, "");
@@ -14,7 +17,7 @@
 //拡張子除外
  function   excludExtension(files){
     for (var i=0 ; i< files.length ; i++){
-      files[i]=files[i].match(/(.*)(?:\.([^.]+$))/)[1];
+      files[i]= '"' + files[i].match(/(.*)(?:\.([^.]+$))/)[1] + '"';
     }
     return files;
   };
@@ -26,7 +29,7 @@
     if (err) return;
     files = excludExtension(files);
     //if (strJSON ==undefined) strJSON = ''
-    strJSON = strJSON + kind + ':[' + files + '],'
+    strJSON = strJSON + '"'  +  kind + '"' + ':[' + files + '],'
     })
   };
 
@@ -34,7 +37,7 @@
   function outDirList(dir){
   //console.log('outDirList') 
     fs.readdir(dir, function(err, files){
-     if (err) throw err;
+     if (err) return;
      files.forEach(function(file) {
        if(fs.statSync( dir + file + '/').isDirectory());
        outFileList( file ,dir + file + '/');
@@ -48,9 +51,10 @@
   var strJSON = '';
   outDirList(dir + '/audio/');
   outDirList(dir + '/img/');
+  setTimeout(function() {
   outFileList('/moves/' , dir + '/moves/');
   strJSON = '{' + strJSON.substr( 0,  strJSON.length-1 ) + '}'
-  fs.writeFileSync(dir + '/data/MV_Project.json', JSON.stringify(strJSON, null, '  '));
-
+  fs.writeFileSync(dir + '/data/MV_Project.json', strJSON);
+  },1000)
 })();
 ```
