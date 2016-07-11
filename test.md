@@ -2,9 +2,6 @@
 (function() {
 'use strict';
 
-(function() {
-'use strict';
-
 // プロジェクトディレクトリー
   DataManager.databaseDirectoryPath = function() {
     var path = window.location.pathname.replace(/(\/www|)\/[^\/]*$/, "");
